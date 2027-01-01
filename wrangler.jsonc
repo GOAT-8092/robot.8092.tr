@@ -1,0 +1,10 @@
+{
+  // Yayınlama: npm run build && wrangler deploy
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "robot-8092",
+  "routes": [{ "pattern": "robot.8092.tr", "custom_domain": true }],
+  "workers_dev": false,
+  "preview_urls": false,
+  "compatibility_date": "2026-06-01",
+  "assets": { "directory": "./dist" }
+}

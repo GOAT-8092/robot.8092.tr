@@ -1,0 +1,39 @@
+{
+  "name": "goat-8092-sunum",
+  "productName": "GOAT 8092 Sunum",
+  "version": "1.0.0",
+  "description": "G.O.A.T. 8092 robot ve takım sunumu, internetsiz",
+  "author": "G.O.A.T. 8092",
+  "private": true,
+  "main": "main.cjs",
+  "scripts": {
+    "site": "cd .. && vite build --outDir cevrimdisi/site --emptyOutDir",
+    "dene": "npm run site && electron .",
+    "exe": "npm run site && electron-builder --win portable --x64 --publish never"
+  },
+  "build": {
+    "appId": "tr.8092.sunum",
+    "directories": {
+      "output": "cikti"
+    },
+    "files": [
+      "main.cjs",
+      "preload.cjs",
+      "site/**"
+    ],
+    "electronLanguages": [
+      "tr",
+      "en-US"
+    ],
+    "win": {
+      "icon": "simge.png"
+    },
+    "portable": {
+      "artifactName": "GOAT-8092-Sunum.exe"
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.8.3",
+    "electron-builder": "^26.18.0"
+  }
+}

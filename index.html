@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>G.O.A.T. 8092: robotumuz ve takımımız</title>
+<meta name="description" content="Tekirdağ'ın FRC takımı G.O.A.T. 8092'nin 2026 robotu, üç boyutlu ve kaydırarak ilerleyen bir sunumda.">
+<meta name="theme-color" content="#512f75">
+<link rel="icon" href="/favicon.svg">
+<link rel="preload" as="fetch" href="/model/robot.glb" crossorigin>
+<link rel="preload" as="fetch" href="/model/karakter.glb" crossorigin>
+<script type="module" src="/src/ana.js"></script>
+</head>
+<body>
+<div id="yukleme" role="status"><img src="/logo/logo-white.svg" alt=""><p>Robot sahneye getiriliyor</p><progress max="1" value="0"></progress></div>
+<canvas id="tuval" aria-label="G.O.A.T. 8092'nin 2026 robotu ve keçi kasklı takım üyesi, üç boyutlu sahnede"></canvas>
+
+<main id="akis">
+<section class="sahne"><div class="yazi acilis">
+  <h1>G.O.A.T. 8092</h1>
+  <p class="buyuk">Tekirdağ’ın ilk FRC takımı.</p>
+  <p>2019’dan beri <i>FIRST</i><sup>®</sup> değerleriyle üretiyor, paylaşıyor ve ilham veriyoruz. <span class="det">Kaydırın, robotumuzu ve bizi tanıyın.</span></p>
+</div></section>
+
+<section class="sahne"><div class="yazi">
+  <h2>FRC, robotların oynadığı bir maç</h2>
+  <p class="orta">Futbolu düşünün: saha, iki taraf, süre ve skor var. FRC’de de hepsi var ama sahada robotlar oynuyor.</p>
+  <p class="orta"><b>O robotları lise öğrencileri tasarlıyor, yapıyor ve sürüyor.</b></p>
+  <p>FRC, <i>FIRST</i> Robotics Competition’ın kısaltması. Dünyanın birçok ülkesinde oynanıyor.</p>
+</div></section>
+
+<section class="sahne"><div class="yazi">
+  <h2>Üç robot, üç robota karşı</h2>
+  <p class="orta">Her takım bir robot getiriyor. Üç takım <b class="r-k">kırmızı</b>, üç takım <b class="r-m">mavi</b> oluyor. Bu üçlülere <b>ittifak</b> deniyor.</p>
+  <p class="orta">Sarı etiketli robot biziz.</p>
+  <p>Sıralama maçlarında ittifaklar hep değişiyor. Bu maçtaki rakibiniz, sonraki maçta ortağınız olabilir. Bu yüzden takımlar birbirine yedek parça verir, robotunu tamir eder.</p>
+</div></section>
+
+<section class="sahne"><div class="yazi">
+  <h2>Bir maç 2 dakika 40 saniye</h2>
+  <div class="tabela" aria-hidden="true"><b id="m-k">0</b><div><span id="m-sure">2:40</span><small id="m-sonuc">Robot kendi başına</small></div><b id="m-m">0</b><i><i id="m-ilerle"></i></i></div>
+  <ol class="sirali"><li><b>İlk 20 saniye: otonom</b><span>Kumandaya dokunmak yasak. Robot, öğrencilerin önceden yazdığı kodla oynuyor.</span></li><li><b>Sonra: sürücülü bölüm</b><span>Öğrenciler kumandayı alıyor. Top topla, geri dön, at.</span></li><li><b>Son 30 saniye</b><span>Bazı robotlar kuleye tırmanıp ek puan alıyor.</span></li></ol>
+  <p class="kucuk">Buradaki maç dört kat hızlı oynuyor.</p>
+</div></section>
+
+<section class="sahne"><div class="yazi">
+  <h2>Topu hedefe at, puanı al</h2>
+  <p class="orta">Işığı yanan hedefe giren <b>her top 1 puan</b>.</p>
+  <p>İki hedefin ışığı sırayla sönüyor. Işığınız sönükken atmak işe yaramıyor, o arada top topluyorsunuz. Süre bitince puanı çok olan ittifak kazanıyor.</p>
+  <p>Bu, 2026’nın oyunu REBUILT. Oyun her yıl baştan değişiyor, robot da öyle.</p>
+  <button class="dugme" data-video="_fybREErgyM" data-dosya="oyun.mp4" data-baslik="REBUILT oyun animasyonu">Oyun videosunu izle</button>
+</div></section>
+
+<section class="sahne"><div class="yazi">
+  <h2>FRC bir lig gibi işliyor</h2>
+  <p class="orta">Galibiyet <b>3 puan</b>, beraberlik <b>1 puan</b>. Futboldaki gibi.</p>
+  <div id="lig" aria-hidden="true"><p><span id="l-durum">1. maç: oynanıyor</span><small>Örnek tablo</small></p><ol><li><span></span><b></b><i></i><b></b></li><li><span></span><b></b><i></i><b></b></li><li><span></span><b></b><i></i><b></b></li><li><span></span><b></b><i></i><b></b></li><li><span></span><b></b><i></i><b></b></li><li><span></span><b></b><i></i><b></b></li></ol></div>
+  <p>Ortaklar her maçta değişiyor ama puanı her takım kendi hanesine yazıyor. Maç içindeki görevler en çok 3 puan daha getiriyor.</p>
+  <p class="kucuk det">Puanlar 2026 kurallarına göre.</p>
+</div></section>
+
+<section class="sahne"><div class="yazi">
+  <h2>Turnuvadan Dünya Şampiyonası’na</h2>
+  <p class="orta">Ligde üst sıralara giren takımın Şampiyonlar Ligi’ne gitmesi gibi.</p>
+  <ol class="sirali"><li><b>1. Sıralama maçları</b><span>Her takım farklı ortaklarla oynar, puan toplar.</span></li><li><b>2. Eleme</b><span>En iyiler ittifakını kendi seçer. İki kez yenilen elenir.</span></li><li><b>3. İlk dört</b><span>Türkiye’deki her turnuvadan, maç ve ödül puanı en yüksek 4 takım doğrudan hak kazanır.</span></li><li><b>4. Dünya Şampiyonası</b><span>ABD’de, dünyanın dört bir yanından yaklaşık 600 takımla.</span></li></ol>
+  <p><b>Biz bu hakkı 2020’de kazandık.</b> Şampiyona pandemi yüzünden iptal edildi.</p>
+</div></section>
+
+<section class="sahne"><div class="yazi">
+  <h2>Üç ilin yarışan tek FRC takımıyız</h2>
+  <p class="orta">Türkiye’deki 2027 turnuvalarına 200’den fazla takım kayıtlı. <b>Tekirdağ, Edirne ve Kırklareli’nden kayıtlı tek aktif takım biziz.</b></p>
+  <p class="orta">Okulunuzda takım kurmak isterseniz yanınızdayız.</p>
+  <p>Robot yapmayı bilmeniz gerekmiyor, biz de sıfırdan başladık. <b>iletisim@8092.tr</b></p>
+</div></section>
+
+<section class="sahne"><div class="yazi">
+  <h2>Altı haftada bir robot</h2>
+  <p>Yeni oyun ocakta bütün dünyaya aynı gün açıklanıyor. Kabaca şöyle ilerliyoruz:</p>
+  <ol class="sirali"><li><b>Oyunu öğren</b><span>Kuralları oku, ne yapacağına karar ver.</span></li><li><b>Çiz</b><span>Robotu bilgisayarda tasarla.</span></li><li><b>Üret</b><span>Parçaları kes, del, yazdır.</span></li><li><b>Birleştir</b><span>Motorları tak, kabloları bağla.</span></li><li><b>Kodla ve dene</b><span>Çalışmayanı bul, düzelt, yeniden dene.</span></li></ol>
+  <p><b>Ardından turnuva.</b></p>
+</div></section>
+
+<section class="sahne"><div class="yazi">
+  <h2>Takımda herkese iş var</h2>
+  <p>Hiç robot yapmamış olabilirsiniz, hepsi takımda öğreniliyor. Beş ekibimiz var:</p>
+  <ol class="sirali"><li><b>Mekanik</b><span>Robotu çizer, keser, monte eder.</span></li><li><b>Elektrik</b><span>Motorlara ve sensörlere güç taşır.</span></li><li><b>Yazılım</b><span>Robota ne yapacağını öğretir.</span></li><li><b>Güvenlik</b><span>Atölyede kimsenin yaralanmamasını sağlar.</span></li><li><b>Halkla İlişkiler</b><span>Sponsor bulur, takımı anlatır.</span></li></ol>
+</div></section>
+
+<section class="sahne"><div class="yazi">
+  <h2>Bu yarışmayı kim düzenliyor?</h2>
+  <p class="orta"><i>FIRST</i>, gençleri bilim ve teknolojiyle buluşturan bir kuruluş. 1989’da kuruldu, her yaş için ayrı bir programı var.</p>
+  <ul class="duz"><li><b><i>FIRST</i> LEGO League:</b> ilkokul ve ortaokul</li><li><b><i>FIRST</i> Tech Challenge:</b> küçük robotlar</li><li><b><i>FIRST</i> Robotics Competition:</b> lise, büyük robotlar. Biz buradayız.</li></ul>
+  <p>Türkiye’de 2015’ten beri Fikret Yüksel Eğitim Vakfı yürütüyor. Beşiktaş, Fenerbahçe ve Galatasaray’ın da FRC takımları var.</p>
+  <button class="dugme" data-video="XLp3fYreLLk" data-dosya="tanitim.mp4" data-baslik="FIRST AGE sezon tanıtımı">2026 sezon tanıtımını izle</button>
+</div></section>
+
+<section class="sahne"><div class="yazi">
+  <h2>Bizim cevabımız</h2>
+  <p>Topu arkadan alan, haznesinde biriktiren ve önündeki dönen taretten atan bir robot.</p>
+  <dl><div><dt>Yükseklik</dt><dd>76 cm</dd></div><div><dt>Hız</dt><dd>yaklaşık 3 m/s</dd></div><div><dt>Taret</dt><dd>sağa ve sola 90°</dd></div></dl>
+  <button class="dugme" data-incele>Robotu kendin incele</button>
+</div></section>
+
+<section class="sahne"><div class="yazi">
+  <h2>Yengeç gibi yan gider</h2>
+  <p>Mecanum tekerleklerin üstündeki küçük makaralar 45° açılı. Her tekerlek ayrı yöne dönünce robot, burnunu çevirmeden yana kayıyor.</p>
+  <dl><div><dt>Motor</dt><dd>4 NEO</dd></div><div><dt>Redüksiyon</dt><dd>10,71:1</dd></div></dl>
+</div></section>
+
+<section class="sahne"><div class="yazi">
+  <h2>Kolu iner, topu kapar</h2>
+  <p>İki pnömatik piston alım kolunu tamponun üstünden yere indiriyor. Dönen rulolar topu içeri çekip hazneye gönderiyor.</p>
+</div></section>
+
+<section class="sahne"><div class="yazi">
+  <h2>Hedef nerede, taret orada</h2>
+  <p>200 dişli tabla atıcıyı döndürüyor. Robot durmadan, namlusunu hedefe çevirip atabiliyor.</p>
+  <dl><div><dt>Atıcı devri</dt><dd>4000 RPM</dd></div><div><dt>Tekerlek</dt><dd>4 inç</dd></div></dl>
+</div></section>
+
+<section class="sahne"><div class="yazi">
+  <h2>Gözü kamera, beyni kod</h2>
+  <p>Limelight kamera sahadaki etiketleri görüyor. Yazdığımız kod mesafeyi hesaplayıp tareti hedefte tutuyor.</p>
+  <p>Kararlar roboRIO üzerinde, Java ile veriliyor. Sürücü bir oyun koluyla komut gönderiyor.</p>
+</div></section>
+
+<section class="sahne"><div class="yazi genis">
+  <h2>İki resmî ödülümüz var</h2>
+  <figure class="odul"><img src="/foto/juri-ozel-odulu-2026.webp" alt="Takım, 2026 Avrasya Regional'da ödül sonrası toplu fotoğrafta" loading="lazy"><button class="dugme" data-yerel="/video/odul.mp4" data-baslik="2026 Jüri Özel Ödülü’nün açıklandığı an">Ödül anını izle</button></figure>
+  <h3>2026 Jüri Özel Ödülü</h3>
+  <p>Avrasya Regional’da jüri, takımın kendine özgü kimliğini ve çabasını ödüllendirdi.</p>
+  <h3>2020 Çaylak Yıldızı Ödülü</h3>
+  <p>İlk yarışmamız Bosphorus Regional’da geldi, Dünya Şampiyonası hakkını da getirdi.</p>
+  <p class="kucuk">Sonbaharda Bükreş’teki RoboChallenge 2026’ya da katıldık.</p>
+</div></section>
+
+<section class="sahne"><div class="yazi">
+  <h2>Neden buradayız?</h2>
+  <h3>Misyonumuz</h3>
+  <p>Fırsat eşitliği sağlayarak gençleri STEM alanında teşvik etmek, takım çalışması ve yenilikçilik ruhuyla geleceğin mühendislerini yetiştirmek.</p>
+  <h3>Vizyonumuz</h3>
+  <p>Türkiye’de robotik kültürünü yaygınlaştırarak uluslararası alanda başarılı, yenilikçi gençler yetiştirmek.</p>
+</div></section>
+
+<section class="sahne"><div class="yazi">
+  <h2>Topluma katkı da puan getiriyor</h2>
+  <p class="orta">Turnuvada en çok puan getiren ödül robota verilmiyor. <b>Impact Award</b>, bilim ve teknolojiyi çevresine en iyi yayan takımın.</p>
+  <dl class="puanlar"><div><dt>Sıralama birinciliği</dt><dd>22 puan</dd></div><div><dt>Engineering Inspiration Ödülü</dt><dd>28 puan</dd></div><div><dt>Impact Award</dt><dd>45 puan</dd></div></dl>
+  <p>Bu puanlar Dünya Şampiyonası hesabına giriyor. Öğrendiğini başkasına anlatmak, robot yapmak kadar değerli.</p>
+  <p class="kucuk det">Puanlar 2026 kurallarına göre.</p>
+</div></section>
+
+<section class="sahne"><div class="yazi genis">
+  <h2>Öğrendiğimizi paylaşıyoruz</h2>
+  <div class="foto"><img src="/foto/kodlama.webp" alt="Bir sınıfta çocuklarla kodlama etkinliği" loading="lazy"><img src="/foto/goat-jr.webp" alt="G.O.A.T. Jr. buluşmasında öğrenciler LEGO robotunu yarışma masasında deniyor" loading="lazy"></div>
+  <ul class="duz isler"><li><b>G.O.A.T. Jr.</b> 2024’te Veliköy Ortaokulu’nda <i>FIRST</i> LEGO League takımı kurduk. Ulusal turnuvada Yenilikçi Proje 4.lüğü, İstanbul’da Özdeğerler 2.liği aldılar.</li><li><b>Okul ziyaretleri</b> 2026’da dokuz ortaokula gidip takımımızı anlattık.</li><li><b>Çerkezköy Endüstriyel Fuarı</b> Üç gün stand açtık, robotumuzu gösterdik.</li><li><b>Türkçe kaynaklar</b> rehber.8092.tr ve frcdesign.8092.tr bütün takımlara açık.</li><li><b>Türk Böbrek Vakfı</b> Kapaklı Diyaliz Merkezi’nde hastaları ziyaret ettik.</li></ul>
+  <p class="kucuk det">Depremzedeler için soba ürettik, fidan diktik, sokak hayvanlarına mama ve kulübe götürdük, SMA için belediyeyle stand açtık.</p>
+</div></section>
+
+<section class="sahne"><div class="yazi okul">
+  <h2>Okulumuzda ne öğreniliyor?</h2>
+  <div class="foto"><img src="/foto/okul-lazer.webp" alt="Okulumuzdaki lazer kesim makinesi metal keserken kıvılcımlar çıkıyor" loading="lazy"><img src="/foto/okul-kimya.webp" alt="Kimya laboratuvarımızda eldivenli bir öğrenci şişeye sıvı aktarıyor" loading="lazy"></div>
+  <ul class="duz isler"><li><b>Beş alan</b> Makine ve tasarım, metal, kimya, endüstriyel otomasyon, plastik.</li><li><b>Gerçek makineler</b> Lazer kesim, CNC ve 3B yazıcıyla parça üretiyoruz.</li><li><b>Fabrikada eğitim</b> Meslek programında 12. sınıflar işletmelerde çalışarak öğreniyor.</li><li><b>Üniversite yolu</b> 2026 mezunlarımız arasında Gazi, Acıbadem ve Namık Kemal üniversitelerine yerleşenler var.</li></ul>
+</div></section>
+
+<section class="sahne"><div class="yazi projeler">
+  <h2>Öğrenciler ne yaptı?</h2>
+  <p class="orta">2026’daki TÜBİTAK bilim fuarımızda 80 öğrenci 19 proje sergiledi.</p>
+  <ul class="duz isler"><li><b>Yangın söndüren robot</b></li><li><b>Devre çizen robot</b></li><li><b>360 derece dönen mini vinç</b></li><li><b>Mutfak atığından aktif karbon</b></li></ul>
+  <p>Bir projemiz TÜBİTAK 2204-A yarışmasında bölge finaline kaldı. İki kaynakçılık takımımız TEKNOFEST 2026’da ön değerlendirmeyi geçti.</p>
+</div></section>
+
+<section class="sahne"><div class="yazi dunya">
+  <h2>Okuldan dünyaya</h2>
+  <ul class="duz isler"><li><b>Romanya</b> Üç öğrencimiz Erasmus+ desteğiyle Bükreş’e gidip RoboChallenge robot yarışmasına katıldı.</li><li><b>İspanya</b> Metal alanında Bask Bölgesi’ndeki Miguel Altuna meslek okuluyla kardeş okul olarak eşleştirildik.</li><li><b>Avrupa’da staj</b> Erasmus+ projesiyle öğrencilerimizin yurt dışındaki işletmelerde staj yapması planlanıyor.</li></ul>
+</div></section>
+
+<section class="sahne"><div class="yazi elmas">
+  <img class="elmas-logo" src="/logo/Elmas.png" alt="ELMAS Programı">
+  <h2>ELMAS okuluyuz</h2>
+  <figure><img src="/foto/elmas-stand.webp" alt="Robotumuz Veliköy OSB MTAL’nin fuar standında, takım üyeleri ve ziyaretçilerle" loading="lazy"></figure>
+  <p>ELMAS, Savunma Sanayii Başkanlığı ile Millî Eğitim Bakanlığı’nın meslek liseleri için ortak programı. Türkiye’deki 13 pilot okuldan biriyiz.</p>
+  <p><b>Neler yaptık?</b> TUSAŞ’ı gezdik. Üç öğrencimiz Bursa’da beş gün 3B tasarım ve üretim eğitimi aldı.</p>
+</div></section>
+
+<section class="sahne"><div class="yazi genis destek">
+  <h2>Bu robotu birlikte yaptık</h2>
+  <ul class="logolar">
+    <li class="b"><img src="/logo/FYF-FYEV.png" alt="Fikret Yüksel Eğitim Vakfı ve Fikret Yüksel Foundation"></li>
+    <li><img src="/logo/Boeing.svg" alt="Boeing" style="--g:100%"></li>
+    <li><img src="/logo/CerkezkoyTSO.png" alt="Çerkezköy Ticaret ve Sanayi Odası" style="--g:72%"></li>
+    <li><img src="/logo/SarayAluminyum.svg" alt="Saray Alüminyum" style="--g:100%"></li>
+    <li><img src="/logo/CetinGroup.png" alt="Çetin Group" style="--g:100%"></li>
+    <li><img src="/logo/ButanMakina.png" alt="Butan Makina" style="--g:100%"></li>
+    <li><img src="/logo/Indcomach.png" alt="Indcomach" style="--g:100%"></li>
+    <li><img src="/logo/AsosProcess.jpg" alt="Asos Process Engineering" style="--g:84%"></li>
+    <li><img src="/logo/Politem.png" alt="Politem" style="--g:100%"></li>
+    <li><img src="/logo/Cemobsan.jpg" alt="Çemobsan" style="--g:92%"></li>
+    <li class="yeni"><img src="/logo/RTX.svg" alt="RTX" style="--g:90%"><span>2027 sponsoru</span></li>
+  </ul>
+</div></section>
+
+<section class="sahne"><div class="yazi">
+  <h2>Bize zaman ayırdığınız için teşekkür ederiz</h2>
+  <div class="iletisim">
+    <ul class="hesap">
+      <li><span>Web</span><a href="https://8092.tr">8092.tr</a></li>
+      <li><span>E-posta</span><a href="mailto:iletisim@8092.tr">iletisim@8092.tr</a></li>
+      <li><span>Instagram</span><a href="https://www.instagram.com/goat8092/">@goat8092</a></li>
+      <li><span>X</span><a href="https://x.com/goat8092">@goat8092</a></li>
+      <li><span>YouTube</span><a href="https://www.youtube.com/@greatestofalltimes8092">@greatestofalltimes8092</a></li>
+      <li><span>LinkedIn</span><a href="https://www.linkedin.com/company/goat8092/">goat8092</a></li>
+      <li><span>GitHub</span><a href="https://github.com/GOAT-8092">GOAT-8092</a></li>
+    </ul>
+    <figure class="karekod"><img src="/karekod.svg" alt="robot.8092.tr adresinin karekodu"><figcaption>Telefonunla okut, robotu kendin çevir<b>robot.8092.tr</b></figcaption></figure>
+  </div>
+  <button class="dugme" data-incele>Robotu kendin incele</button>
+</div></section>
+</main>
+
+<nav id="cubuk" aria-label="Sunum">
+  <button id="geri" aria-label="Önceki sahne"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+  <label><span class="gizli">Sahne seç</span><select id="secim"></select></label>
+  <button id="ileri" aria-label="Sonraki sahne"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+  <button id="tam" aria-label="Sunum modu, tam ekran" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg><span>Sun</span></button>
+  <button id="cik" aria-label="Uygulamayı kapat" hidden><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+</nav>
+
+<aside id="panel" hidden aria-label="Robotu incele">
+  <div class="ust"><h2>Robotu incele</h2><button class="dugme" id="kapat">Sunuma dön</button></div>
+  <p id="bilgi" aria-live="polite">Sürükleyip çevirin, yaklaşıp uzaklaşın. Bir parçaya dokununca ne işe yaradığı burada yazar.</p>
+  <label>Taret <input type="range" id="k-taret" min="-90" max="90" value="0"></label>
+  <label>Alım kolu <input type="range" id="k-alim" min="0" max="1" step="0.01" value="0"></label>
+  <label>Parçalara ayır <input type="range" id="k-patla" min="0" max="1" step="0.01" value="0"></label>
+  <button class="dugme" id="k-at">Top at</button>
+</aside>
+
+<dialog id="video"><button class="dugme" id="video-kapat">Kapat</button><div></div></dialog>
+<noscript>Bu sayfa üç boyutlu sahne için JavaScript kullanıyor.</noscript>
+</body>
+</html>

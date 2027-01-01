@@ -1,0 +1,15 @@
+G.O.A.T. 8092 SUNUMU (internetsiz)
+
+1. "GOAT-8092-Sunum.exe" dosyasına çift tıklayın. İlk açılış yarım dakikaya yakın sürebilir.
+2. Windows "bilgisayarınızı korudu" derse: Ek bilgi > Yine de çalıştır.
+3. İleri / geri: ok tuşları, boşluk ya da sunum kumandası. Tahtada parmakla kaydırın.
+4. Kapatmak için alttaki çubukta X düğmesine basın. Tam ekrandan çıkmak: F11.
+
+VİDEOLAR
+"videolar" klasörü EXE'nin yanında kalsın, ikisini birlikte taşıyın.
+  oyun.mp4     REBUILT oyun animasyonu (5. sahne)
+  tanitim.mp4  Sezon tanıtımı (8. sahne)
+Ödül anı videosu (17. sahne) uygulamanın içindedir, ayrı dosyası yoktur.
+Videolar FIRST'e aittir. Paket takımın sunumları içindir, internete yüklemeyin.
+
+Windows 10 veya 11, 64 bit gerekir.
