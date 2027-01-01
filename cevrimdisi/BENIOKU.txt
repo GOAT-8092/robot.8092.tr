@@ -9,7 +9,7 @@ VİDEOLAR
 "videolar" klasörü EXE'nin yanında kalsın, ikisini birlikte taşıyın.
   oyun.mp4     REBUILT oyun animasyonu (5. sahne)
   tanitim.mp4  Sezon tanıtımı (8. sahne)
-Ödül anı videosu (17. sahne) uygulamanın içindedir, ayrı dosyası yoktur.
+Maç videosu (4. sahne) ve ödül anı videosu (17. sahne) uygulamanın içindedir, ayrı dosyaları yoktur.
 Videolar FIRST'e aittir. Paket takımın sunumları içindir, internete yüklemeyin.
 
 Windows 10 veya 11, 64 bit gerekir.

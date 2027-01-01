@@ -54,8 +54,10 @@ Yayın: `npm run build && wrangler deploy` (Cloudflare, `robot.8092.tr`).
 ## İnternetsiz sürüm (Windows EXE)
 
 `cevrimdisi/` altında, Electron ile. `cd cevrimdisi && npm install && npm run exe`, çıktı `cevrimdisi/cikti/GOAT-8092-Sunum.exe`.
-Mac'te denemek için `npm run dene`. Videolar EXE'nin yanındaki `videolar` klasöründen okunur (`oyun.mp4`, `tanitim.mp4`), EXE'ye gömülmez. Ödül anı videosu (`public/video/odul.mp4`) ise sitenin parçasıdır, EXE'nin içinden gelir. Cloudflare tek dosyada 25 MB sınırı koyduğu için sıkıştırılmış hâli kullanılıyor.
+Mac'te denemek için `npm run dene`. Videolar EXE'nin yanındaki `videolar` klasöründen okunur (`oyun.mp4`, `tanitim.mp4`), EXE'ye gömülmez. Ödül anı (`public/video/odul.mp4`) ve maç videosu (`public/video/mac.mp4`) ise sitenin parçasıdır, EXE'nin içinden gelir. Cloudflare tek dosyada 25 MB sınırı koyduğu için sıkıştırılmış hâlleri kullanılıyor.
+
+Maç videosu, *FIRST*'ün YouTube'daki Avrasya Regional 2026 18. sıralama maçı kaydından kısaltıldı (`3NOi8he6ILI`). Robotu izleyen ok `araclar/mac-videosu/iz.py`, kurgu ve canlı skor `kur.py` ile üretildi.
 
 ## Görseller ve haklar
 
-*FIRST*, FYF ve sponsor logoları sahiplerine aittir. Fotoğraflar ve ödül videosu takımın çalışmalarını göstermek için buradadır, başka bir yerde kullanmadan önce takıma yazın: iletisim@8092.tr
+*FIRST*, FYF ve sponsor logoları sahiplerine aittir. Maç görüntüsü *FIRST*'ün yayınından alınmıştır. Fotoğraflar ve ödül videosu takımın çalışmalarını göstermek için buradadır, başka bir yerde kullanmadan önce takıma yazın: iletisim@8092.tr
